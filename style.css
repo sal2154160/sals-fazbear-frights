@@ -23,7 +23,7 @@ header img {
 }
 
 /* miscellaneous */
-p, h1, h2, h3, h4, h5, li {
+p, h1, h2, h3, h4, h5 {
   margin: 0px;
   padding: 0.4em;
   line-height: 1em;
@@ -46,6 +46,7 @@ div.center {
 .center img {
   max-height: 300px;
   max-width: 45%;
+  border-radius: 8px;
 }
 .center h1 {text-align: left;}
 .center p {text-align: left;}
@@ -58,21 +59,22 @@ div.center {
 .horizontalNav {
   margin-top: auto;
   margin-right: 6px;
-  margin-bottom: 6px;
+  margin-bottom: 8px;
 }
 .horizontalNav ul {
   display: flex;
   flex-flow: row wrap;
-  width: 320px;
-  margin-top: auto;
   margin-bottom: 0px;
-  padding: 0px;
   list-style: none;
 }
 .horizontalNav ul li {
-  margin-left: auto;
-  margin-right: auto;
+  padding: 0px 8px;
   text-align: center;
+  line-height: 14px;
+  transition: font-size .5s;
+}
+.horizontalNav ul li:hover {
+  font-size: 24px;
 }
 .horizontalNav a {text-decoration: none;}
 .horizontalNav a:hover {text-decoration: underline;}
