@@ -11,6 +11,6 @@
   to design but given the amount of content there is I felt this would be too
   ambitious.</p>
   <h1>Website Link</h1>
-  <p>Coming Soon</p>
+  <p><a href="https://sal2154160.github.io/sals-fazbear-frights/w/tickets.html">link<a></p>
   <h1>Video</h1>
   <p>Coming Soon</p>
