@@ -44,12 +44,15 @@ div.center {
   margin-bottom: 20px;
 }
 .center img {
-  height: 300px;
-  margin-right: 60px;
+  max-height: 300px;
+  max-width: 45%;
 }
 .center h1 {text-align: left;}
 .center p {text-align: left;}
-.center div {margin-left: 20px;}
+.center div {
+  width: 55%;
+  margin-left: auto;
+}
 
 /* Horizontal Nav */
 .horizontalNav {
