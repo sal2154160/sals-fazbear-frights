@@ -5,7 +5,7 @@ html {
 }
 body {
   margin: 0px auto;
-  background-color: rgb(233, 245, 215);
+  background-color: rgb(246, 252, 237);
 }
 
 /* Header & Footer */
@@ -13,7 +13,7 @@ header, footer {
   display: flex;
   flex-flow: row wrap;
   color: white;
-  background-color: rgb(101, 126, 52);
+  background-color: rgb(78, 97, 40);
 }
 header a {margin-right: auto; font-size: 1.3em;}
 header img {
@@ -23,7 +23,7 @@ header img {
 }
 
 /* miscellaneous */
-p, h1, h2, h3, h4, h5 {
+p, h1, h2 {
   margin: 0px;
   padding: 0.4em;
   line-height: 1em;
@@ -32,7 +32,13 @@ section {
   width: 70%;
   margin: 0px auto;
 }
-a {color: white;}
+a {
+  color: white;
+  transition: color .5s;
+}
+a:hover {
+  color: rgb(250, 242, 185);
+}
 h1, h2#sub, p {text-align: center;}
 h1#sup {padding-bottom: 0;}
 h2#sub {padding-top: 0;}
@@ -42,17 +48,26 @@ div.center {
   display: flex;
   margin-top: 20px;
   margin-bottom: 20px;
+  padding: 8px;
+  border-radius: 8px;
+  background-color: rgb(233, 245, 215);
 }
 .center img {
   max-height: 300px;
   max-width: 45%;
   border-radius: 8px;
 }
-.center h1 {text-align: left;}
+.center h1 {
+  padding-top: 0px;
+  text-align: left;
+}
+.center p, 
+  .center h1 {padding-right: 0px;}
 .center p {text-align: left;}
 .center div {
   width: 55%;
   margin-left: auto;
+  padding-left: 40px;
 }
 
 /* Horizontal Nav */
@@ -69,13 +84,10 @@ div.center {
 }
 .horizontalNav ul li {
   padding: 0px 8px;
-  text-align: center;
   line-height: 14px;
   transition: font-size .5s;
 }
-.horizontalNav ul li:hover {
-  font-size: 24px;
-}
+.horizontalNav ul li:hover {font-size: 24px;}
 .horizontalNav a {text-decoration: none;}
 .horizontalNav a:hover {text-decoration: underline;}
 
