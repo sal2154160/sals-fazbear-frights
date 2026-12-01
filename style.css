@@ -44,6 +44,7 @@ h1#sup {padding-bottom: 0;}
 h2#sub {padding-top: 0;}
 dt {font-size: 1.2em;}
 
+/* Center Divs */
 div.center {
   display: flex;
   margin-top: 20px;
@@ -68,6 +69,26 @@ div.center {
   width: 55%;
   margin-left: auto;
   padding-left: 40px;
+}
+
+/* Weekly Schedule */
+table.week {
+  width: 100%;
+  margin: 0px auto;
+  background-color: rgb(233, 245, 215);
+  border-collapse: collapse;
+}
+.week th {
+  width: 14%;
+  background-color: rgb(125, 148, 83);
+  border: 2px solid rgb(78, 97, 40);
+  color: white;
+  font-size: 20px;
+}
+.week td {
+  border: 2px solid rgb(184, 194, 171);
+  text-align: center;
+  font-size: 0.9em;
 }
 
 /* Horizontal Nav */
