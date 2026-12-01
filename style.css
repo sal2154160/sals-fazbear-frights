@@ -40,8 +40,8 @@ a:hover {
   color: rgb(250, 242, 185);
 }
 h1, h2#sub, p {text-align: center;}
-h1#sup {padding-bottom: 0;}
-h2#sub {padding-top: 0;}
+#sup {padding-bottom: 0;}
+#sub {padding-top: 0;}
 dt {font-size: 1.2em;}
 
 /* Center Divs */
@@ -71,25 +71,38 @@ div.center {
   padding-left: 40px;
 }
 
-/* Weekly Schedule */
-table.week {
+/* Tables */
+table {
   width: 100%;
   margin: 0px auto;
   background-color: rgb(233, 245, 215);
   border-collapse: collapse;
 }
-.week th {
+th {
   width: 14%;
   background-color: rgb(125, 148, 83);
   border: 2px solid rgb(78, 97, 40);
   color: white;
   font-size: 20px;
 }
-.week td {
+td {
+  padding: 4px;
   border: 2px solid rgb(184, 194, 171);
   text-align: center;
   font-size: 0.9em;
 }
+tbody {border: 2px solid rgb(184, 194, 171);}
+
+/* Weekly Schedule */
+
+/* Monthly Calander */
+#month td {
+  height: 60px;
+  vertical-align: bottom;
+  text-align: left;
+}
+td#today {background-color: rgb(212, 230, 184);}
+td.empty {border: 0px solid rgb(184, 194, 171);}
 
 /* Horizontal Nav */
 .horizontalNav {
