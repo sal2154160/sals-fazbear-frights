@@ -22,7 +22,11 @@ header img {
   padding: 0px;
 }
 header {margin-bottom: 30px;}
-footer {margin-top: 30px;}
+footer {
+  margin-top: 30px;
+  padding-top: 8px;
+  padding-bottom: 16px;
+}
 
 /* miscellaneous */
 p, h1, h2, h3 {
