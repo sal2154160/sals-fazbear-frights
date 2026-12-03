@@ -13,4 +13,4 @@
   <h1>Website Link</h1>
   <p><a href="https://sal2154160.github.io/sals-fazbear-frights/index.html">link<a></p>
   <h1>Video</h1>
-  <p>Coming Soon</p>
+  <p><a href="https://github.com/sal2154160/sals-fazbear-frights/blob/main/final-Project-Recording.mp4">link</a></p>
