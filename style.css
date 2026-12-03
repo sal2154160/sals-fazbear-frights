@@ -35,8 +35,11 @@ p, h1, h2, h3 {
   line-height: 1em;
 }
 section {
-  width: 70%;
+  box-sizing: border-box;
+  width: 100%;
   margin: 0px auto;
+  padding-right: 8px;
+  padding-left: 8px;
 }
 a {
   color: white;
@@ -142,7 +145,13 @@ div.display {
   border-radius: 8px;
 }
 .display img {width: 100%;}
-.display h2 {clear: both; width: 100%;}
+.display h2 {
+  box-sizing: border-box;
+  padding-left: 0px;
+  padding-right: 0px;
+  clear: both;
+  width: 100%;
+}
 
 /* Monthly Calander */
 table#month {margin-bottom: 8px;}
@@ -177,8 +186,23 @@ td.empty {border: 0px solid rgb(184, 194, 171);}
 
 /* Horizontal List */
 .horizontalList {
-  width: 280px;
+  width: 30%;
   margin: 8px 8px;
 }
-.horizontalList:first-of-type {margin-left: auto;}
-.horizontalList:last-of-type {margin-right: auto;}
+
+@media screen and (min-width:900px) {
+/* Section */
+  section {
+    width: 70%;
+    margin: 0px auto;
+  padding-right: 0px;
+  padding-left: 0px;
+  }
+/* Horizontal List */
+  .horizontalList {
+    width: 280px;
+    margin: 8px 8px;
+  }
+  .horizontalList:first-of-type {margin-left: auto;}
+  .horizontalList:last-of-type {margin-right: auto;}
+}
