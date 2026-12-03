@@ -111,11 +111,12 @@ form {
   border-radius: 8px;
 }
 form div:last-of-type {margin-top: 20px;}
-form div h2, form div h3 {
-}
+form h2 {margin-left: 0px; padding-left: 0px;}
+form div h3 {margin-left: 0px; padding-left: 0px;}
 form > input {margin-top: 20px;}
 label {
    display: inline-block;
+   margin-top: 8px;
    width: 150px;
 }
 
