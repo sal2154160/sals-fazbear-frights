@@ -5,7 +5,7 @@
     <meta charset="utf-8">
     <link rel="stylesheet" href="../style.css">
     <link rel="icon" href="../images/icon.png">
-    <script src="../fazfright-Tickets.js"></script>
+    <script src="../fazfright-Tickets.js" defer></script>
   </head>
   <body>
     <header>
@@ -19,13 +19,34 @@
       </nav>
     </header>
     <section>
-      <h1>Ticket Purchasing Options</h1>
-      <form action="http://www.example.com/fazfright/tickets" method="post">
-        <label for="ticketBox">Amount of Tickets</label>
-        <input type="number" name="ticketQuantity" id="ticketBox">
-        <label for="timeBox">Time Slot</label>
-        <input type="time" name="timeSelecter" id="timeBox" step="1800">
-      </form>
+      <div class="sides">
+        <form action="http://www.example.com/fazfright/tickets" method="post" id="ticketForm">
+        <h2>Ticket Purchasing Options</h2>
+          <div>
+            <label for="ticketBox">Amount of Tickets</label>
+            <input type="number" name="ticketQuantity" id="ticketBox" value="1" max="20" min="1" oninput="updatePrice()">
+          </div>
+          <div>
+            <label for="timeBox">Time Slot</label>
+            <input type="time" name="timeSelecter" id="timeBox" step="1800">
+          </div>
+            <div>
+            <label for="dateBox">Date Slot</label>
+            <input type="date" name="dateSelecter" id="dateBox" min="5">
+          </div>
+          <div>
+            <h2 class="sup">Final Price</h2>
+            <h3 class="sub" id="price">$6.99</h3>
+          </div>
+          <input type="submit" value="Click To Payment"></input>
+        </form>
+        <div class="display">
+          <div>
+            <img src="../images/ticketpass.png" alt="Photo of a ticket">
+          </div>
+          <h2>$6.99 per ticket</h2>
+        </div>
+      </div>
     </section>
     <footer>
       <dl class="horizontalList">

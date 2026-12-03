@@ -21,10 +21,11 @@ header img {
   margin: 6px;
   padding: 0px;
 }
+header {margin-bottom: 30px;}
 footer {margin-top: 30px;}
 
 /* miscellaneous */
-p, h1, h2 {
+p, h1, h2, h3 {
   margin: 0px;
   padding: 0.4em;
   line-height: 1em;
@@ -37,19 +38,15 @@ a {
   color: white;
   transition: color .5s;
 }
-a:hover {
-  color: rgb(250, 242, 185);
-}
+a:hover {color: rgb(250, 242, 185);}
 p a {
   color: black;
   transition: color .5s;
 }
-p a:hover {
-  color: rgb(150, 139, 51);
-}
-h1, h2#sub, p {text-align: center;}
-#sup {padding-bottom: 0;}
-#sub {padding-top: 0;}
+p a:hover {color: rgb(150, 139, 51);}
+h1, h2.sub, p {text-align: center;}
+.sup {padding-bottom: 0;}
+.sub {padding-top: 0;}
 dt {font-size: 1.2em;}
 
 /* Center Divs */
@@ -101,7 +98,46 @@ td {
 }
 tbody {border: 2px solid rgb(184, 194, 171);}
 
-/* Weekly Schedule */
+/* 2 wide Divs */
+div.sides {display: flex;}
+
+/* Ticket Form */
+form {
+  width: 65%;
+  padding: 8px;
+  margin-right: 80px;
+  background-color: rgb(233, 245, 215);
+  border: 2px solid rgb(184, 194, 171);
+  border-radius: 8px;
+}
+form div:last-of-type {margin-top: 20px;}
+form div h2, form div h3 {
+}
+form > input {margin-top: 20px;}
+label {
+   display: inline-block;
+   width: 150px;
+}
+
+/* Ticket Display */
+div.display {
+  width: 240px;
+  margin-left: auto;
+  padding: 8px;
+  background-color: rgb(233, 245, 215);
+  border: 2px solid rgb(184, 194, 171);
+  border-radius: 8px;
+}
+.display div {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 8px;
+  background-color: rgb(246, 252, 237);
+  border: 2px solid rgb(184, 194, 171);
+  border-radius: 8px;
+}
+.display img {width: 100%;}
+.display h2 {clear: both; width: 100%;}
 
 /* Monthly Calander */
 table#month {margin-bottom: 8px;}
